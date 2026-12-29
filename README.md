@@ -47,7 +47,7 @@ flowchart LR
 
 You need a web browser and a free [Kaggle](https://www.kaggle.com) account, which gives you a GPU.
 
-**Get only the `code` and `data` folders.** Use the download button on the [live website](https://nirban-roy.github.io/SLM-Guided-Drone/#code), or run:
+**⬇ Get the code and data with Git**
 
 ```bash
 git clone --depth 1 --filter=blob:none --sparse https://github.com/Nirban-Roy/SLM-Guided-Drone.git

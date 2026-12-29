@@ -47,7 +47,13 @@ flowchart LR
 
 You need a web browser and a free [Kaggle](https://www.kaggle.com) account, which gives you a GPU.
 
-**[⬇ Download the run files (code and data, ZIP)](https://github.com/Nirban-Roy/SLM-Guided-Drone/raw/main/run-files.zip)**
+**Get only the `code` and `data` folders.** Use the download button on the [live website](https://nirban-roy.github.io/SLM-Guided-Drone/#code), or run:
+
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/Nirban-Roy/SLM-Guided-Drone.git
+cd SLM-Guided-Drone
+git sparse-checkout set code data
+```
 
 ### Tune and test the models
 
@@ -75,8 +81,7 @@ SLM-Guided-Drone/
 │   ├── farmer-test/
 │   └── sayings-test/
 ├── README.md
-├── index.html
-└── run-files.zip
+└── index.html
 ```
 
 <div align="center">

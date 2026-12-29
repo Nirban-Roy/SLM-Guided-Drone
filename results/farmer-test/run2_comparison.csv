@@ -1,0 +1,12 @@
+Model,Parameters (billion),Approx. size at 4-bit (GB),"Sayings test, fine-tuned (%)","Farmer test, base plain (%)",base plain seconds,"Farmer test, base checks (%)",base checks seconds,"Farmer test, tuned plain (%)",tuned plain seconds,"Farmer test, tuned checks (%)",tuned checks seconds,"Sayings test, not fine-tuned (%)",Better way to use it,Combined score (%),Within 10 points of best,No smaller model scores as high
+SmolLM2-135M-Instruct,0.135,0.08,24.7,25.5,42,27.1,283,25.1,43,26.7,291,24.0,"fine-tuned, chain of checks",25.7,False,True
+Qwen2.5-0.5B-Instruct,0.494,0.3,39.7,27.7,100,32.9,703,32.2,105,33.2,715,28.9,"fine-tuned, chain of checks",36.5,False,True
+Qwen3-0.6B,0.596,0.36,53.5,35.2,154,32.3,1034,32.0,156,36.4,1052,41.4,"fine-tuned, chain of checks",45.0,False,True
+TinyLlama-1.1B-Chat-v1.0,1.1,0.66,26.1,24.6,230,28.6,1621,24.8,235,29.2,1661,26.4,"fine-tuned, chain of checks",27.6,False,False
+Qwen2.5-1.5B-Instruct,1.544,0.93,68.6,43.3,265,44.5,1834,40.5,271,43.1,1877,55.5,"fine-tuned, chain of checks",55.8,True,True
+SmolLM2-1.7B-Instruct,1.711,1.03,30.2,30.6,307,36.5,2129,34.4,315,32.7,2185,28.4,"not fine-tuned, chain of checks",32.5,False,False
+Qwen3-1.7B,1.721,1.03,68.5,40.3,329,41.3,2286,38.9,335,40.6,2332,65.9,"fine-tuned, chain of checks",54.5,True,False
+granite-3.1-2b-instruct,2.534,1.52,36.1,34.7,516,36.3,3551,32.7,542,34.4,3801,56.6,"not fine-tuned, chain of checks",46.5,False,False
+SmolLM3-3B,3.075,1.85,61.6,44.4,612,47.5,4610,40.6,630,42.5,4719,56.3,"fine-tuned, chain of checks",52.0,True,False
+Qwen2.5-3B-Instruct,3.086,1.85,67.8,48.7,497,52.2,3484,43.8,511,40.0,3569,64.5,"not fine-tuned, chain of checks",58.4,True,True
+Phi-4-mini-instruct,3.836,2.3,74.3,40.7,551,51.3,3919,40.9,567,48.5,4013,62.1,"fine-tuned, chain of checks",61.4,True,True
